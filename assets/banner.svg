@@ -1,0 +1,148 @@
+<svg width="100%" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vanshika — CSE Student GitHub Profile Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="55%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+
+    <radialGradient id="top-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 60) rotate(22) scale(520 260)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.065" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="right-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 165) scale(220 220)">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rule-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#e4e4e7" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#27272a" stop-opacity="0.2" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#3f3f46" fill-opacity="0.45" />
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="18" />
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(0.82); }
+      }
+      @keyframes floatOrbit {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes sweepLine {
+        0% { transform: translateX(-260px); opacity: 0; }
+        35% { opacity: 0.85; }
+        70% { opacity: 0.85; }
+        100% { transform: translateX(620px); opacity: 0; }
+      }
+      .status-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 2.8s ease-in-out infinite;
+      }
+      .orbit-group {
+        animation: floatOrbit 6s ease-in-out infinite;
+      }
+      .sweep {
+        animation: sweepLine 5.2s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bg-grad)" />
+    <rect width="1200" height="320" fill="url(#dot-grid)" opacity="0.55" />
+    <rect width="1200" height="320" fill="url(#top-glow)" />
+    <rect width="1200" height="320" fill="url(#right-glow)" />
+
+    <!-- Subtle architectural corner brackets -->
+    <path d="M28 44 V28 H44" stroke="#52525b" stroke-width="1.25" stroke-linecap="square" />
+    <path d="M1156 28 H1172 V44" stroke="#52525b" stroke-width="1.25" stroke-linecap="square" />
+    <path d="M28 276 V292 H44" stroke="#52525b" stroke-width="1.25" stroke-linecap="square" />
+    <path d="M1156 292 H1172 V276" stroke="#52525b" stroke-width="1.25" stroke-linecap="square" />
+
+    <!-- Top bar metadata -->
+    <text x="64" y="64" fill="#a1a1aa" font-size="13" letter-spacing="2.4" class="mono">
+      // PORTFOLIO · @VANSHIKAA024
+    </text>
+
+    <!-- Status Pill -->
+    <rect x="974" y="43" width="162" height="30" rx="15" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+    <circle cx="994" cy="58" r="4" fill="#f4f4f5" class="status-dot" />
+    <text x="1008" y="62.5" fill="#e4e4e7" font-size="11.5" letter-spacing="1.6" font-weight="600" class="mono">
+      CSE STUDENT
+    </text>
+
+    <!-- Main Hero Typography -->
+    <text x="64" y="148" fill="#fafafa" font-size="60" font-weight="700" letter-spacing="-1.6" class="sans">
+      Vanshika
+    </text>
+
+    <text x="66" y="188" fill="#a1a1aa" font-size="20" font-weight="400" letter-spacing="0.2" class="sans">
+      CSE Student · Building full-stack software with Java, React &amp; MySQL
+    </text>
+
+    <!-- Animated accent rule -->
+    <rect x="64" y="218" width="660" height="1" fill="#27272a" />
+    <rect x="64" y="218" width="140" height="1.5" fill="url(#rule-sweep)" class="sweep" />
+
+    <!-- Bottom Stack Strip -->
+    <g class="mono" font-size="12.5" letter-spacing="1.8" fill="#d4d4d8">
+      <rect x="64" y="242" width="68" height="28" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="98" y="260.5" text-anchor="middle">JAVA</text>
+
+      <rect x="144" y="242" width="76" height="28" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="182" y="260.5" text-anchor="middle">REACT</text>
+
+      <rect x="232" y="242" width="114" height="28" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="289" y="260.5" text-anchor="middle">JAVASCRIPT</text>
+
+      <rect x="358" y="242" width="76" height="28" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="396" y="260.5" text-anchor="middle">MYSQL</text>
+
+      <rect x="446" y="242" width="102" height="28" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="497" y="260.5" text-anchor="middle">HTML / CSS</text>
+
+      <rect x="560" y="242" width="44" height="28" rx="6" fill="#18181b" stroke="#27272a" />
+      <text x="582" y="260.5" text-anchor="middle">C</text>
+    </g>
+
+    <!-- Right-side Minimalist Geometric Emblem -->
+    <g class="orbit-group" transform="translate(995, 178)">
+      <circle cx="0" cy="0" r="82" stroke="#27272a" stroke-width="1" stroke-dasharray="4 6" />
+      <circle cx="0" cy="0" r="58" stroke="#3f3f46" stroke-width="1" />
+      <circle cx="0" cy="0" r="34" fill="#18181b" stroke="#52525b" stroke-width="1.2" />
+
+      <!-- Code diamond / monogram lines -->
+      <path d="M-12 -6 L-20 0 L-12 6" stroke="#fafafa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M12 -6 L20 0 L12 6" stroke="#fafafa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 -12 L-4 12" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" />
+
+      <!-- Orbit nodes -->
+      <circle cx="58" cy="0" r="3.5" fill="#fafafa" />
+      <circle cx="-58" cy="0" r="2.5" fill="#71717a" />
+      <circle cx="0" cy="-82" r="3" fill="#a1a1aa" />
+      <circle cx="0" cy="82" r="2.5" fill="#52525b" />
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" stroke="#27272a" stroke-width="1.5" />
+</svg>

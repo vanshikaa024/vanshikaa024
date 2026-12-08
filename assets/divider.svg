@@ -1,0 +1,6 @@
+<svg width="100%" viewBox="0 0 1200 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <line x1="0" y1="14" x2="576" y2="14" stroke="#3f3f46" stroke-opacity="0.45" stroke-width="1" />
+  <rect x="594" y="8" width="12" height="12" transform="rotate(45 600 14)" fill="#18181b" stroke="#71717a" stroke-width="1.25" />
+  <circle cx="600" cy="14" r="2" fill="#e4e4e7" />
+  <line x1="624" y1="14" x2="1200" y2="14" stroke="#3f3f46" stroke-opacity="0.45" stroke-width="1" />
+</svg>

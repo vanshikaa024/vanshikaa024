@@ -1,0 +1,23 @@
+<svg width="100%" viewBox="0 0 1200 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vanshika GitHub Profile Footer">
+  <defs>
+    <linearGradient id="footer-bg" x1="0" y1="0" x2="1200" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="50%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="102" rx="14" fill="url(#footer-bg)" stroke="#27272a" stroke-width="1.5" />
+  <line x1="48" y1="34" x2="1152" y2="34" stroke="#27272a" stroke-width="1" />
+  <circle cx="600" cy="34" r="3" fill="#fafafa" />
+  <text x="600" y="64" text-anchor="middle" fill="#e4e4e7" font-size="13" letter-spacing="3.2" font-weight="600" class="mono">
+    LEARN · BUILD · ITERATE
+  </text>
+  <text x="600" y="84" text-anchor="middle" fill="#71717a" font-size="11.5" letter-spacing="1.6" class="mono">
+    GITHUB.COM/VANSHIKAA024
+  </text>
+</svg>
