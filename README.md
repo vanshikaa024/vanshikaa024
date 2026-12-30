@@ -38,6 +38,13 @@ MySQL
 - PR: [#5970 — Merged](https://github.com/eclipse-jdt/eclipse.jdt.core/pull/5970)
 
 
+- Fixed sub-millisecond precision issues in compile-time measurements.
+- Updated duration measurements to use nanoseconds and improved comparison accuracy.
+- Formatted test output in milliseconds with three decimal places.
+- Verified 57 tests with 0 failures.
+- PR: [#6023 — Merged](https://github.com/eclipse-jdt/eclipse.jdt.core/issues/5406)
+
+
 
 ### 📊 GitHub Activity
 
